@@ -9,7 +9,7 @@
     sudo apt install python3-virtualenv
     python3 -m venv media_client_env
     ```
-    Enable the newly created environment
+    Enable the newly created environment.
     ```
     source media_client_env/bin/activate
     ```
@@ -22,7 +22,7 @@
 
 * Install [PostgreSQL](https://www.postgresql.org/)
 
-    PostgreSQL is required by [psycopg2](https://pypi.org/project/psycopg2/)
+    PostgreSQL is required by [psycopg2](https://pypi.org/project/psycopg2/).
     ```
     sudo apt install postgresql ibpq-dev
     ```
@@ -40,7 +40,7 @@
     ```
     python3 -m venv media_client_env
     ```
-    Enable the newly created environment
+    Enable the newly created environment.
     ```
     media_client_env\Scripts\activate.bat
     ```
@@ -53,7 +53,7 @@
 
 * Install [PostgreSQL](https://www.postgresql.org/)
 
-    PostgreSQL is required by [psycopg2](https://pypi.org/project/psycopg2/)
+    PostgreSQL is required by [psycopg2](https://pypi.org/project/psycopg2/).
 
 * Install the latest package using pip.
     ```
@@ -65,3 +65,4 @@
 ```
 python3 -m horus_media_examples.example_strategy --help
 ```
+See [example strategy tool](https://github.com/horus-view-and-explore/horus-media-client/wiki/Example-strategy-tool).
