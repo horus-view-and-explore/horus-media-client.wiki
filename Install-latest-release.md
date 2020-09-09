@@ -1,12 +1,8 @@
-# Horus Media Server Client
-
-An [Horus Media Server](https://horus.nu/horus-geo-suite/) client python library
-
-## Install latest release
+# Install latest release
 
 **Warning:** This guide assumes that your Python 3.* installation uses `python3` and `pip3` binaries.
 
-### Ubuntu 20.04
+## Ubuntu 20.04
 
 * Create a Python [Virtual Environment](https://docs.python.org/3/tutorial/venv.html) _(Optional)_
     ```
