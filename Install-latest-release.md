@@ -1,5 +1,3 @@
-# Install latest release
-
 **Warning:** This guide assumes that your Python 3.* installation uses `python3` and `pip3` binaries.
 
 ## Ubuntu 20.04
