@@ -1,1 +1,2 @@
-Welcome to the horus-media-client wiki!
+## Horus Media Server Client Wiki
+An Horus Media Server client python library
