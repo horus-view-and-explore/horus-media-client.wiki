@@ -14,6 +14,7 @@
     source media_client_env/bin/activate
     ```
     Assuming `~/home/my_user/media_client/` as the current working directory.
+
     Now the terminal prompt should look similar to this:
     ```
     (media_client_env) my_user@ubuntu:~/home/my_user/media_client/$
@@ -44,6 +45,7 @@
     media_client_env\Scripts\activate.bat
     ```
     Assuming `C:\Users\my_user\media_client\` as the current working directory.
+
     Now the terminal prompt should look similar to this:
     ```
     (media_client_env) C:\Users\my_user\media_client>
