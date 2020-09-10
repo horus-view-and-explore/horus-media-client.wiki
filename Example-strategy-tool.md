@@ -1,6 +1,3 @@
-Example Strategy
-=======
-
 The Example
 -----------
 
