@@ -1,6 +1,3 @@
-The Example
------------
-
 The following text uses an example use case to give an overview of how a solution can be implemented using the Horus Media Server.
 
 The Use Case
