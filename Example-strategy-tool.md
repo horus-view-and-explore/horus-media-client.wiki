@@ -37,8 +37,11 @@ The Python Script
 
 The implementation of the presented strategy can be seen [here](https://github.com/horus-view-and-explore/horus-media-client/blob/master/horus_media_examples/example_strategy.py).
 
+**Warning:**
+> * The script is a command line tool, it requires an installation of the Horus Media Server.
+> * The Horus Media Server has to be running and successfully configured.
+> * You might have to update the parameters of the example depending on the recordings available on your system.
 
-The script is a command line tool, it requires an installation of the Horus Media Server.
 The tool can be launched with this command:
 ```
 python3 -m horus_media_examples.example_strategy --help
