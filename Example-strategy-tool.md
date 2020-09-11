@@ -53,21 +53,53 @@ Below is an example of a search command:
 python3 -m horus_media_examples.example_strategy 4.478295,51.923927,44.19 --path D:/recordings/output_images/ --clipping 15 45 --mode spherical --size 256 1024 --distance 7
 ```
 
-The command is structured as follows:
-```
-python3
--> example strategy file
--> target location in lon,lat,alt
--> path where rendered images are saved
--> target location should be between 15-45 degrees
--> spherical image render mode
--> size of rendered image
--> maximum distance from target location
-```
-
 ## Usage
 
 See `python3 -m horus_media_examples.example_strategy --help` for extended option list
+```
+usage: example_strategy.py [-h] [-r [ID [ID ...]]] [-s URL] [-f HORIZONTAL VERTICAL] [-m {panoramic,spherical,orthographic}] [-si WIDTH HEIGHT]
+                           [-ci MIN MAX] [-d DISTANCE] [--path PATH] [--attempts NUMBER] [-gsc GEOM_SCALE] [-gw GEOM_WIDTH] [-gh GEOM_HEIGHT]
+                           [-gd GEOM_DIST] [-gs GEOM_SHIFT] [--db-name DB_NAME] [--db-user DB_USER] [--db-password DB_PASSWORD]
+                           [--db-host DB_HOST] [--db-port DB_PORT]
+                           lon,lat,alt [lon,lat,alt ...]
+
+positional arguments:
+  lon,lat,alt           target GPS location in decimal degrees
+
+optional arguments:
+  -h, --help            show this help message and exit
+  -r [ID [ID ...]], --recording [ID [ID ...]]
+                        recording id (default: None)
+  -s URL, --server URL  Horus Media Server endpoint (default: http://localhost:5050/web/)
+  -f HORIZONTAL VERTICAL, --fov HORIZONTAL VERTICAL
+                        field of view size in degrees (default: (25, 90))
+  -m {panoramic,spherical,orthographic}, --mode {panoramic,spherical,orthographic}
+                        rendering mode (default: panoramic)
+  -si WIDTH HEIGHT, --size WIDTH HEIGHT
+                        size of the image (spherical), size of the back-buffer (orthographic) (default: (1024, 1024))
+  -ci MIN MAX, --clipping MIN MAX
+                        clipping interval in degrees (default: (15, 100))
+  -d DISTANCE, --distance DISTANCE
+                        maximum distance from the target in meters (default: 10)
+  --path PATH           output location (default: None)
+  --attempts NUMBER     maximum number of attempts (default: 100)
+  -gsc GEOM_SCALE, --geom-scale GEOM_SCALE
+                        output scale in px/m (orthographic) (default: 400)
+  -gw GEOM_WIDTH, --geom-width GEOM_WIDTH
+                        geometry width (orthographic) (default: 6)
+  -gh GEOM_HEIGHT, --geom-height GEOM_HEIGHT
+                        geometry height (orthographic) (default: 2)
+  -gd GEOM_DIST, --geom-dist GEOM_DIST
+                        geometry distance (orthographic) (default: 4)
+  -gs GEOM_SHIFT, --geom-shift GEOM_SHIFT
+                        geometry shift (orthographic) (default: 0)
+  --db-name DB_NAME     the database name (default: HorusWebMoviePlayer)
+  --db-user DB_USER     database user name used to authenticate (default: postgres)
+  --db-password DB_PASSWORD
+                        database password used to authenticate (default: None)
+  --db-host DB_HOST     database database host address (default: localhost)
+  --db-port DB_PORT     database connection port number (default: 5432)
+```
 
 ## Samples
 ```
