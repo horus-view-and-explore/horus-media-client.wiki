@@ -6,7 +6,7 @@
 * Create a Python [Virtual Environment](https://docs.python.org/3/tutorial/venv.html) _(Optional)_
     
     ```
-    sudo apt install python3-virtualenv
+    sudo apt install python3-venv
     python3 -m venv media_client_env
     ```
     Enable the newly created environment.
@@ -24,7 +24,7 @@
 
     PostgreSQL is required by [psycopg2](https://pypi.org/project/psycopg2/).
     ```
-    sudo apt install postgresql ibpq-dev
+    sudo apt install postgresql libpq-dev
     ```
 
 * Install the latest package using pip.
