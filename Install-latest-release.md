@@ -24,9 +24,12 @@
 
     PostgreSQL is required by [psycopg2](https://pypi.org/project/psycopg2/).
     ```
-    sudo apt install postgresql libpq-dev
+    sudo apt install postgresql libpq-dev python3-dev
     ```
-
+    Wheel is required to install [psycopg2](https://pypi.org/project/psycopg2/).
+    ```
+    pip3 install wheel
+    ```
 * Install the latest package using pip.
     ```
     pip3 install horus-media-client
